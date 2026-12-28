@@ -489,6 +489,30 @@
      Init
      ------------------------------------------------------------------------ */
   document.addEventListener('DOMContentLoaded', () => {
+    // Theme toggle (dark default / light optional)
+    const themeToggle = document.getElementById('themeToggle');
+    const syncThemeBtn = () => {
+      if (!themeToggle) return;
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      const label = isLight ? 'Switch to dark theme' : 'Switch to light theme';
+      themeToggle.setAttribute('aria-label', label);
+      themeToggle.setAttribute('title', label);
+    };
+    syncThemeBtn();
+    if (themeToggle) {
+      themeToggle.addEventListener('click', () => {
+        const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        const next = isLight ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('aiw-theme', next);
+        } catch {
+          // Ignore storage error
+        }
+        syncThemeBtn();
+      });
+    }
+
     // Mobile nav toggle
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mainNav = document.getElementById('mainNav');

@@ -1135,3 +1135,178 @@ code {
     transition: none !important;
   }
 }
+
+/* ==========================================================================
+   Theme Toggle Button & Institutional Light Mode ([data-theme="light"])
+   ========================================================================== */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.theme-toggle:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+  background: var(--card-hover);
+}
+
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="light"] .theme-toggle .icon-sun {
+  display: none;
+}
+
+[data-theme="light"] .theme-toggle .icon-moon {
+  display: block;
+}
+
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-elevated: #f5f6f8;
+  --card: #ffffff;
+  --card-hover: #f7f8fb;
+  --border: #e2e5ec;
+  --border-strong: #c9cfd9;
+
+  --text: #0c0d10;
+  --text-secondary: #434857;
+  --text-muted: #666c7e;
+
+  --cobalt: #335cff;
+  --cobalt-hover: #254be5;
+  --mint: #0d8265;
+  --mint-soft: rgba(13, 130, 101, 0.1);
+  --violet: #5a42d6;
+  --violet-soft: rgba(90, 66, 214, 0.09);
+  --red: #c93434;
+  --red-soft: rgba(201, 52, 52, 0.08);
+}
+
+[data-theme="light"] .site-header {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+[data-theme="light"] .hero-bg-img {
+  opacity: 0.12;
+  filter: grayscale(1) contrast(1.05);
+}
+
+[data-theme="light"] .hero-bg-scrim {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.88) 65%, #ffffff 100%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.65) 65%, rgba(255, 255, 255, 0.9) 100%);
+}
+
+[data-theme="light"] .pillar-card {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="light"] .eval-badge {
+  border-color: rgba(13, 130, 101, 0.28);
+}
+
+[data-theme="light"] .eval-status.proto {
+  background: rgba(51, 92, 255, 0.1);
+  border-color: rgba(51, 92, 255, 0.3);
+  color: #254be5;
+}
+
+[data-theme="light"] .eval-status.planned {
+  border-color: rgba(13, 130, 101, 0.28);
+}
+
+[data-theme="light"] .pill-tag {
+  color: #4f37c2;
+}
+
+[data-theme="light"] .eval-card-foot .link-arrow,
+[data-theme="light"] .about-split .link-arrow {
+  color: var(--cobalt);
+}
+
+[data-theme="light"] .eval-card:hover .eval-card-foot .link-arrow {
+  color: var(--cobalt-hover);
+}
+
+[data-theme="light"] .eval-media {
+  background: #f4f5f8;
+}
+
+[data-theme="light"] .eval-media::after {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 65%, rgba(12, 13, 16, 0.12) 100%);
+}
+
+[data-theme="light"] .modal-backdrop {
+  background: rgba(12, 13, 16, 0.42);
+}
+
+[data-theme="light"] .dossier-reality-box {
+  color: #7d1d1d;
+}
+
+[data-theme="light"] .main-nav.open {
+  background: rgba(255, 255, 255, 0.98);
+}
+
+[data-theme="light"] .eval-svg-art rect[fill="#101116"] {
+  fill: #f4f5f8;
+}
+
+[data-theme="light"] .eval-svg-art rect[fill="#15161b"],
+[data-theme="light"] .eval-svg-art circle[fill="#15161b"] {
+  fill: #ffffff;
+}
+
+[data-theme="light"] .eval-svg-art rect[stroke="#262830"],
+[data-theme="light"] .eval-svg-art circle[stroke="#262830"],
+[data-theme="light"] .eval-svg-art line[stroke="#262830"] {
+  stroke: #d8dbe4;
+}
+
+[data-theme="light"] .eval-svg-art circle[stroke="#a1a6b3"] {
+  stroke: #434857;
+}
+
+[data-theme="light"] .eval-svg-art line[stroke="#343744"] {
+  stroke: #9ea5b8;
+}
+
+[data-theme="light"] .eval-svg-art text[fill="#ffffff"] {
+  fill: #0c0d10;
+}
+
+[data-theme="light"] .eval-svg-art text[fill="#a1a6b3"] {
+  fill: #434857;
+}
+
+[data-theme="light"] .eval-svg-art text[fill="#767b89"] {
+  fill: #666c7e;
+}
+
+[data-theme="light"] .eval-svg-art text[fill="#7ce0c3"] {
+  fill: #0d8265;
+}
+
+[data-theme="light"] .eval-svg-art text[fill="#c4b7ff"] {
+  fill: #5a42d6;
+}
+
+[data-theme="light"] .eval-svg-art text[fill="#a3b8ff"] {
+  fill: #335cff;
+}
+
+[data-theme="light"] .eval-svg-art text[fill="#e55353"] {
+  fill: #c93434;
+}
