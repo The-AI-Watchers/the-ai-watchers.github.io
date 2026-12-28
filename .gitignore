@@ -1,0 +1,6 @@
+# Local-only files excluded from public GitHub Pages repository
+chat-history.md
+README_DEPLOY.md
+server.js
+Start AI Watchers Localhost.bat
+gh-login.bat

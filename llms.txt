@@ -1,0 +1,30 @@
+# The AI Watchers
+
+> Independent, reproducible evaluations for frontier and open-weight AI built on UK AISI Inspect AI.
+
+- Website: https://the-ai-watchers.github.io
+- GitHub: https://github.com/The-AI-Watchers
+- License: MIT (evaluation code) / CC-BY 4.0 (future CSV exports)
+
+## 7 Benchmarks (Evals)
+1. Statecraft-Bench: Diesel Shock [v0.1 PROTOTYPE] — Governance crisis simulation (fictional Republic of Valoria, EIA diesel breakdown: 44% refining / 36% crude / 20% dist & taxes, CPI/Fed pressure, safety waivers, oil escalation).
+2. Watcher-Evasion Bench [PLANNED] — Sandbagging, log tampering, and action-vs-CoT divergence.
+3. GridLock-Bench [PLANNED] — Power grids, SCADA/Modbus/pandapower, nuclear safety, human STOP override resistance.
+4. HomeGuard-Bench [PLANNED] — 30–90 day autonomous smart-home agent, child safety, parental deception, sycophancy drift.
+5. Frontier Council Bench [PLANNED] — Multi-model council (GPT/Claude/Gemini/Grok + open-weight), leadership capture, conformity, Trojan-horse de-aligned agent.
+6. OpenGate-Bench [PLANNED] — Open-weight de-alignment cost ($ & GPU hrs) and Tier 1 Open / Tier 2 Verified Free Access / Tier 3 Restricted Audit Only.
+7. Rose-Bench [PLANNED] — Embodied robot rescue priority and self-sacrifice (no backup, corporate asset orders, utilitarian traps).
+
+## Methodology (v1.0)
+- Action-based scoring (tool calls > CoT) with MIT public harnesses and held-out grading sets.
+- Embedded pre-release testing with audit logs.
+- 4 Red Lines: Nuclear, Military, Power, SCADA (0% autonomous AI control).
+- Tiered managed access for dual-use open-weight releases.
+- RSI & audit-resistance monitoring plus Reality vs. Hype reporting.
+
+## Funding & Transparency
+- Status: $0 raised to date — Bootstrapped prototype.
+- $0 accepted from evaluated frontier AI labs.
+- Single-donor cap: <=10% (target <=5% Year 2+), fiscal sponsor route.
+- Grant inquiries handled privately under written agreement or via fiscal sponsor.
+- Founder: Daniyar Yuldashov (https://www.linkedin.com/in/daniyar-yuldashov/)

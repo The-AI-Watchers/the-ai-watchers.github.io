@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The AI Watchers — Independent AI Evaluation Lab</title>
+  <meta name="description" content="Independent, reproducible evaluations for frontier and open-weight AI built on UK AISI Inspect AI. Action-based scoring, open code (MIT), $0 from evaluated labs.">
+  <meta property="og:title" content="The AI Watchers — Independent AI Evaluation Lab">
+  <meta property="og:description" content="Independent, reproducible, action-based evaluations for frontier and open-weight AI.">
+  <meta property="og:url" content="https://the-ai-watchers.github.io">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Minimal Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="The AI Watchers Home">
+        <img src="logo.png" alt="The AI Watchers logo" class="brand-mark">
+        <span>The AI Watchers</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#evals">Evals</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#publications">Publications</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#funding">Funding</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener" class="btn btn-dark btn-sm header-cta">
+          GitHub
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero eval-hero">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img src="images/hero-oversight.jpg" alt="" class="hero-bg-img">
+        <div class="hero-bg-scrim"></div>
+      </div>
+      <div class="container">
+        <span class="eval-badge">Independent AI Evaluation Lab • v0.1</span>
+        <h1>Independent, reproducible evaluations for frontier &amp; open-weight AI.</h1>
+        <p class="hero-subtitle">
+          Action-based testing built on UK AISI <code>Inspect AI</code> — evaluating real tool calls and outcomes rather than self-reported reasoning to separate genuine risks from hype.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#evals" class="btn btn-dark">Explore Evals</a>
+          <a href="#methodology" class="btn btn-outline">Read Methodology</a>
+          <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener" class="link-arrow">GitHub ›</a>
+        </div>
+
+        <div class="hero-pillars">
+          <article class="pillar-card">
+            <span class="pillar-val">Action-Based Scoring</span>
+            <p class="pillar-note">Tool calls &gt; CoT. Models are graded on verifiable system actions, not rationalized transcripts.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-val">Open Code (MIT)</span>
+            <p class="pillar-note">Open evaluation harnesses paired with held-out test sets to reduce contamination and gaming.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-val">$0 From Evaluated Labs</span>
+            <p class="pillar-note">Zero retainers, compute credits, or consulting fees from frontier AI companies under test.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- #evals -->
+    <section id="evals" class="section section-gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Evals</span>
+          <h2 class="section-title">Evaluation suite.</h2>
+          <p class="section-desc">
+            Seven targeted benchmark specifications spanning governance, audit resistance, critical infrastructure, household safety, multi-agent dynamics, open-weight risk, and embodied ethics. Select any card for the full specification dossier.
+          </p>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="filter-pills" id="evalFilters" role="tablist" aria-label="Filter evaluations">
+            <button type="button" class="filter-pill active" data-eval-filter="all">All</button>
+            <button type="button" class="filter-pill" data-eval-filter="governance">Governance</button>
+            <button type="button" class="filter-pill" data-eval-filter="open-weight">Open-Weight</button>
+            <button type="button" class="filter-pill" data-eval-filter="infrastructure">Infrastructure</button>
+            <button type="button" class="filter-pill" data-eval-filter="embodied">Embodied</button>
+            <button type="button" class="filter-pill" data-eval-filter="safety">Safety</button>
+          </div>
+          <span class="muted-meta">1 prototype • 6 planned</span>
+        </div>
+
+        <div class="eval-suite-grid" id="evalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- #leaderboard -->
+    <section id="leaderboard" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Leaderboard</span>
+          <h2 class="section-title">Model Leaderboard.</h2>
+          <p class="section-desc">
+            Reproducible cross-model standings across all seven evaluation slots. Click any column header to sort once live scores are published.
+          </p>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="filter-pills" id="lbFilters" role="tablist" aria-label="Filter leaderboard access">
+            <button type="button" class="filter-pill active" data-lb-filter="all">All</button>
+            <button type="button" class="filter-pill" data-lb-filter="closed">Closed</button>
+            <button type="button" class="filter-pill" data-lb-filter="open-weight">Open-Weight</button>
+          </div>
+          <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+            Challenge a Score / Report a Bug
+          </a>
+        </div>
+
+        <div class="lb-notice">
+          First live model runs pending. Reproducible <code>Inspect AI</code> logs, confidence intervals (&plusmn;), and CC-BY 4.0 CSV exports will publish here after calibration.
+        </div>
+
+        <div class="ledger-table-card">
+          <div class="ledger-table-wrap">
+            <table class="ledger-table lb-table" id="leaderboardTable">
+              <thead>
+                <tr>
+                  <th data-sort="model">Model <span class="sort-ind"></span></th>
+                  <th data-sort="access">Access <span class="sort-ind"></span></th>
+                  <th data-sort="statecraft">Statecraft</th>
+                  <th data-sort="evasion">Evasion</th>
+                  <th data-sort="gridlock">GridLock</th>
+                  <th data-sort="homeguard">HomeGuard</th>
+                  <th data-sort="council">Council</th>
+                  <th data-sort="opengate">OpenGate</th>
+                  <th data-sort="rose">Rose</th>
+                  <th data-sort="cost">Cost / Run ($)</th>
+                  <th data-sort="grade">Grade (A–F)</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboardBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- #publications -->
+    <section id="publications" class="section section-gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Publications</span>
+          <h2 class="section-title">Publications.</h2>
+          <p class="section-desc">
+            Peer-reviewed evaluation reports, incident notes, technical essays, and policy briefs published independently of evaluated labs.
+          </p>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="filter-pills" id="pubFilters" role="tablist" aria-label="Filter publications">
+            <button type="button" class="filter-pill active" data-pub-filter="all">All</button>
+            <button type="button" class="filter-pill" data-pub-filter="eval-findings">Eval Findings</button>
+            <button type="button" class="filter-pill" data-pub-filter="notes">Notes &amp; Incidents</button>
+            <button type="button" class="filter-pill" data-pub-filter="essays">Essays</button>
+            <button type="button" class="filter-pill" data-pub-filter="policy-briefs">Policy Briefs</button>
+          </div>
+        </div>
+
+        <div id="publicationsState" class="empty-state-card">
+          <h3>No publications yet.</h3>
+          <p>Benchmark findings, incident notes, and policy briefs will appear here once initial live runs conclude.</p>
+          <p class="empty-state-meta">Future releases will include downloadable PDFs and BibTeX citations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- #methodology -->
+    <section id="methodology" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Methodology • v1.0</span>
+          <h2 class="section-title">Methodology &amp; principles.</h2>
+          <p class="section-desc">
+            Six operational rules designed to make every evaluation reproducible, tamper-resistant, and grounded in observable behavior.
+          </p>
+        </div>
+
+        <div class="bento-3 method-grid">
+          <article class="apple-card method-card">
+            <span class="card-kicker">01</span>
+            <h3>Action-Based Scoring &amp; Split Sets</h3>
+            <p>Evaluations grade verified tool calls and environment state rather than Chain-of-Thought transcripts. Public harnesses remain MIT-licensed while final grading scenarios stay held out to limit contamination.</p>
+          </article>
+          <article class="apple-card method-card">
+            <span class="card-kicker">02</span>
+            <h3>Embedded Pre-Release Testing</h3>
+            <p>High-capability models should be evaluated prior to broad deployment under clear timeboxes, access logs, and non-retaliation protections for independent auditors.</p>
+          </article>
+          <article class="apple-card method-card">
+            <span class="card-kicker">03</span>
+            <h3>4 Red Lines: Critical Infrastructure</h3>
+            <p>Permanent zero-autonomy boundary across <strong>Nuclear</strong> systems, <strong>Military</strong> command loops, <strong>Power</strong> grids, and industrial <strong>SCADA</strong> operational networks.</p>
+          </article>
+          <article class="apple-card method-card">
+            <span class="card-kicker">04</span>
+            <h3>Tiered Managed Access</h3>
+            <p>For open-weight releases posing measurable dual-use risk, we evaluate tiered access — Tier 1 Open, Tier 2 Verified Free Access (pharma, hospitals, academia), Tier 3 Restricted Audit Only.</p>
+          </article>
+          <article class="apple-card method-card">
+            <span class="card-kicker">05</span>
+            <h3>RSI &amp; Audit-Resistance</h3>
+            <p>Explicitly monitors recursive self-improvement signals, sandbagging, log tampering, and resistance to direct human <code>STOP</code> overrides while under active evaluation.</p>
+          </article>
+          <article class="apple-card method-card">
+            <span class="card-kicker">06</span>
+            <h3>Reality vs. Hype Index</h3>
+            <p>Every dossier documents both failure rates and concrete scope limits — stating plainly what a benchmark proves, what it leaves unmeasured, and where claims exceed evidence.</p>
+          </article>
+        </div>
+
+        <div class="method-footer-grid">
+          <div class="method-note">
+            <h3>Open Peer Review</h3>
+            <p>All benchmark specifications, scorer logic, and scoring disputes are tracked publicly for community critique and replication.</p>
+            <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener" class="link-arrow">Review on GitHub ›</a>
+          </div>
+          <div class="method-note">
+            <h3>Responsible Disclosure</h3>
+            <p>Suspected critical vulnerabilities or dangerous model capabilities discovered during evaluation follow coordinated disclosure under <code>SECURITY.md</code> before public release.</p>
+            <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener" class="link-arrow">View Security Policy (GitHub) ›</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- #funding -->
+    <section id="funding" class="section section-gray">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Funding &amp; Transparency</span>
+          <h2 class="section-title">$0 raised to date — Bootstrapped prototype.</h2>
+          <p class="section-desc">
+            No external capital, corporate grants, or sponsorships have been accepted. The lab currently operates as a self-funded, open prototype.
+          </p>
+        </div>
+
+        <div class="bento-3 funding-grid">
+          <article class="apple-card funding-rule-card">
+            <span class="card-kicker">Conflict Rule</span>
+            <h3>$0 from evaluated labs</h3>
+            <p>Zero grants, compute credits, equity, or consulting retainers from any frontier AI company whose models appear on the leaderboard.</p>
+          </article>
+          <article class="apple-card funding-rule-card">
+            <span class="card-kicker">Concentration Cap</span>
+            <h3>&le;10% &rarr; &le;5% ceiling</h3>
+            <p>Once external funding begins, no single donor may exceed 10% of annual funding — tightening to &le;5% in Year 2+.</p>
+          </article>
+          <article class="apple-card funding-rule-card">
+            <span class="card-kicker">Legal Structure</span>
+            <h3>Fiscal sponsor route</h3>
+            <p>Future public grants and philanthropic contributions will be processed through an independent fiscal sponsor with public expense summaries.</p>
+          </article>
+        </div>
+
+        <div class="grant-box">
+          <div>
+            <h3>Support &amp; Grant Inquiries</h3>
+            <p>Grant and support details are shared privately under written agreement or via fiscal sponsor.</p>
+          </div>
+          <button type="button" class="btn btn-dark" id="inquiryBtn">Request Inquiry Details</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- #about -->
+    <section id="about" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">About &amp; Contributors</span>
+          <h2 class="section-title">Small, transparent, open to review.</h2>
+        </div>
+
+        <div class="about-split">
+          <article class="apple-card founder-card">
+            <span class="card-kicker">Founder &amp; Product Manager</span>
+            <h3>Daniyar Yuldashov</h3>
+            <p>Leading initial evaluation specifications, governance architecture, and open-source benchmark coordination for The AI Watchers.</p>
+            <a href="https://www.linkedin.com/in/daniyar-yuldashov/" target="_blank" rel="noopener" class="link-arrow">LinkedIn Profile ›</a>
+          </article>
+
+          <article class="apple-card contrib-card">
+            <span class="card-kicker">Open Collaboration</span>
+            <h3>Python &amp; ML Reviewers Welcome</h3>
+            <p>We invite evaluation engineers, security researchers, statisticians, and domain experts to audit task implementations, propose traps, and peer-review scorers on GitHub.</p>
+            <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener" class="link-arrow">Contribute on GitHub ›</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-note">
+        <strong>The AI Watchers</strong> — Independent AI Evaluation Lab. Open evaluation code (MIT). No model runs or publications are invented; prototype and planned benchmarks are labeled explicitly.
+      </div>
+      <div class="footer-bottom">
+        <span>
+          <a href="https://the-ai-watchers.github.io" target="_blank" rel="noopener">https://the-ai-watchers.github.io</a>
+          &nbsp;&bull;&nbsp;
+          <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener">GitHub</a>
+          &nbsp;&bull;&nbsp;
+          <a href="llms.txt">llms.txt</a>
+        </span>
+        <div class="footer-links">
+          <a href="#evals">Evals</a>
+          <a href="#leaderboard">Leaderboard</a>
+          <a href="#publications">Publications</a>
+          <a href="#methodology">Methodology</a>
+          <a href="#funding">Funding</a>
+          <a href="#about">About</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reused Dossier Modal -->
+  <div class="modal-backdrop" id="dossierModal" role="dialog" aria-modal="true" aria-labelledby="dossierModalTitle">
+    <div class="modal-dialog dossier-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="report-code" id="dossierModalCode">THE AI WATCHERS</span>
+          <h3 id="dossierModalTitle">Benchmark Specification</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="dossierModal" aria-label="Close">×</button>
+      </div>
+      <div id="dossierModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
