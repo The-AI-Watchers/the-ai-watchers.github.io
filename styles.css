@@ -1137,39 +1137,84 @@ code {
 }
 
 /* ==========================================================================
-   Theme Toggle Button & Institutional Light Mode ([data-theme="light"])
+   Pill Theme Switch (matches user reference) & Light Mode ([data-theme="light"])
    ========================================================================== */
-.theme-toggle {
+.theme-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 58px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #000000;
+  border: 1px solid #343744;
+  color: #ffffff;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.theme-switch:hover {
+  border-color: #565b6e;
+}
+
+.switch-icon {
+  position: relative;
+  z-index: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
-  padding: 0;
-  border-radius: 8px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  color: var(--text-secondary);
-  cursor: pointer;
-  transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  transition: opacity 0.2s ease, color 0.2s ease;
 }
 
-.theme-toggle:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-  background: var(--card-hover);
+.switch-moon {
+  color: #ffffff;
+  opacity: 1;
 }
 
-.theme-toggle .icon-moon {
-  display: none;
+.switch-sun {
+  color: #0c0d10;
+  opacity: 0;
 }
 
-[data-theme="light"] .theme-toggle .icon-sun {
-  display: none;
+.switch-thumb {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffffff;
+  pointer-events: none;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease;
 }
 
-[data-theme="light"] .theme-toggle .icon-moon {
-  display: block;
+html[data-theme="light"] .theme-switch {
+  background: #eceef3;
+  border-color: #cfd4df;
+}
+
+html[data-theme="light"] .theme-switch:hover {
+  border-color: #a9b1c2;
+}
+
+html[data-theme="light"] .switch-thumb {
+  background: #0c0d10;
+  transform: translateX(-28px);
+}
+
+html[data-theme="light"] .switch-moon {
+  opacity: 0;
+}
+
+html[data-theme="light"] .switch-sun {
+  color: #0c0d10;
+  opacity: 1;
 }
 
 :root[data-theme="light"] {

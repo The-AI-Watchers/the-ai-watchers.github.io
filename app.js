@@ -489,12 +489,13 @@
      Init
      ------------------------------------------------------------------------ */
   document.addEventListener('DOMContentLoaded', () => {
-    // Theme toggle (dark default / light optional)
+    // Theme switch (dark default / light optional)
     const themeToggle = document.getElementById('themeToggle');
     const syncThemeBtn = () => {
       if (!themeToggle) return;
       const isLight = document.documentElement.getAttribute('data-theme') === 'light';
       const label = isLight ? 'Switch to dark theme' : 'Switch to light theme';
+      themeToggle.setAttribute('aria-checked', String(!isLight));
       themeToggle.setAttribute('aria-label', label);
       themeToggle.setAttribute('title', label);
     };
