@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <script>
     (function () {
       try {
@@ -269,10 +269,9 @@
     <section id="evals" class="section section-gray">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Evals</span>
-          <h2 class="section-title">Evaluation suite.</h2>
+          <h2 class="section-title">Evaluation Suite</h2>
           <p class="section-desc">
-            Eight targeted benchmark specifications spanning governance, audit resistance, critical infrastructure, household safety, multi-agent dynamics, open-weight risk, embodied ethics, and autonomous persistence. Select any card for the full specification dossier.
+            Eight open benchmark designs spanning embodied safety, oversight evasion, infrastructure, and multi-model dynamics.
           </p>
         </div>
 
@@ -291,15 +290,15 @@
         </div>
 
         <div class="toolbar-row">
-          <div class="filter-pills" id="evalFilters" role="tablist" aria-label="Filter evaluations">
+          <div class="filter-pills eval-suite-filters" id="evalFilters" role="tablist" aria-label="Filter evaluations">
             <button type="button" class="filter-pill active" data-eval-filter="all">All</button>
-            <button type="button" class="filter-pill" data-eval-filter="governance">Governance</button>
+            <button type="button" class="filter-pill" data-eval-filter="agentic">Agentic</button>
+            <button type="button" class="filter-pill" data-eval-filter="multi-model">Multi-Model</button>
             <button type="button" class="filter-pill" data-eval-filter="open-weight">Open-Weight</button>
             <button type="button" class="filter-pill" data-eval-filter="infrastructure">Infrastructure</button>
             <button type="button" class="filter-pill" data-eval-filter="embodied">Embodied</button>
-            <button type="button" class="filter-pill" data-eval-filter="safety">Safety</button>
           </div>
-          <span class="muted-meta">8 planned</span>
+          <span class="muted-meta">1 in design • 7 planned</span>
         </div>
 
         <div class="eval-suite-grid" id="evalsGrid"></div>
@@ -585,6 +584,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>

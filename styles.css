@@ -1919,3 +1919,198 @@ html[data-theme="light"] .mega-eval-link:hover {
     padding-top: 10px;
   }
 }
+
+/* ==========================================================================
+   Evaluation Suite v2 — Reference Screenshot Layout (Light + Dark Safe)
+   ========================================================================== */
+:root {
+  --sv-bg: #11131a;
+  --sv-title: #f8fafc;
+  --sv-ink: #e2e8f0;
+  --sv-muted: #94a3b8;
+  --sv-grid: #2a2f3d;
+  --sv-node-fill: #181b24;
+  --sv-node-stroke: #33394a;
+  --sv-node-accent-fill: rgba(37, 99, 235, 0.14);
+  --sv-cal-dot: #262c3a;
+}
+
+:root[data-theme="light"] {
+  --sv-bg: #f8fafc;
+  --sv-title: #0f172a;
+  --sv-ink: #1e293b;
+  --sv-muted: #64748b;
+  --sv-grid: #cbd5e1;
+  --sv-node-fill: #ffffff;
+  --sv-node-stroke: #cbd5e1;
+  --sv-node-accent-fill: #eff6ff;
+  --sv-cal-dot: #e2e8f0;
+}
+
+.eval-svg-adaptive .sv-bg { fill: var(--sv-bg); }
+.eval-svg-adaptive .sv-title { fill: var(--sv-title); }
+.eval-svg-adaptive .sv-ink { fill: var(--sv-ink); }
+.eval-svg-adaptive .sv-muted { fill: var(--sv-muted); }
+.eval-svg-adaptive .sv-grid { stroke: var(--sv-grid); }
+.eval-svg-adaptive .sv-grid-dash { stroke: var(--sv-grid); }
+.eval-svg-adaptive .sv-line { stroke: var(--sv-muted); }
+.eval-svg-adaptive .sv-node { fill: var(--sv-node-fill); stroke: var(--sv-node-stroke); }
+.eval-svg-adaptive .sv-node-accent { fill: var(--sv-node-accent-fill); stroke: #2563eb; }
+.eval-svg-adaptive .sv-cal-dot { fill: var(--sv-cal-dot); }
+
+/* Keep filter pills crisp cobalt blue when active */
+.eval-suite-filters .filter-pill.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.eval-suite-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.eval-card-v2 {
+  background: var(--card);
+  border: 1px solid #262830;
+  border-radius: 16px;
+  padding: 12px;
+  gap: 0;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+html[data-theme="light"] .eval-card-v2 {
+  background: #ffffff;
+  border-color: #e5e7eb;
+}
+
+.eval-card-v2:hover {
+  border-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="light"] .eval-card-v2:hover {
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+.eval-media-frame {
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--sv-bg);
+}
+
+.eval-media-frame .eval-svg-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.eval-card-body-v2 {
+  padding: 16px 8px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+
+.eval-card-head-v2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.eval-card-head-v2 h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.eval-pill-v2 {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  background: transparent;
+}
+
+.eval-pill-v2.is-design {
+  border-color: rgba(16, 185, 129, 0.45);
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+html[data-theme="light"] .eval-pill-v2.is-design {
+  color: #047857;
+  border-color: rgba(4, 120, 87, 0.35);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.eval-tag-v2 {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: #7c65f6;
+}
+
+html[data-theme="light"] .eval-tag-v2 {
+  color: #5a42d6;
+}
+
+.eval-desc-v2 {
+  margin: 2px 0 6px;
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.eval-foot-v2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.eval-stack-v2 {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.eval-link-v2 {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #2563eb;
+  transition: transform 0.14s ease;
+}
+
+html[data-theme="light"] .eval-link-v2 {
+  color: #2563eb;
+}
+
+.eval-card-v2:hover .eval-link-v2 {
+  transform: translateX(2px);
+}
+
+@media (max-width: 767px) {
+  .eval-suite-grid {
+    grid-template-columns: 1fr;
+  }
+}
