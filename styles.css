@@ -1755,3 +1755,167 @@ html[data-theme="light"] .eval-svg-art line[stroke="#a1a6b3"] {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Andon Labs-Inspired Full-Width 2-Column Evals Mega-Menu
+   ========================================================================== */
+.nav-mega-wrap {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-evals-trigger[aria-expanded="true"] {
+  color: var(--text);
+}
+
+.nav-mega-wrap.open .nav-caret {
+  transform: rotate(180deg);
+}
+
+.evals-mega-panel {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+  z-index: 190;
+}
+
+html[data-theme="light"] .evals-mega-panel {
+  background: #ffffff;
+  border-bottom-color: var(--border);
+  box-shadow: 0 16px 38px rgba(12, 13, 16, 0.08);
+}
+
+.nav-mega-wrap.open .evals-mega-panel {
+  display: block;
+}
+
+.evals-mega-inner {
+  padding-top: 32px;
+  padding-bottom: 24px;
+}
+
+.evals-mega-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 48px;
+}
+
+.evals-mega-col {
+  display: grid;
+  gap: 4px;
+}
+
+.mega-eval-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  margin: 0 -14px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color 0.14s ease, transform 0.14s ease;
+}
+
+.mega-eval-link:hover {
+  background: var(--card);
+  transform: translateX(3px);
+}
+
+html[data-theme="light"] .mega-eval-link:hover {
+  background: var(--bg-elevated);
+}
+
+.mega-eval-title {
+  font-size: 1.18rem;
+  font-weight: 450;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.mega-eval-badge {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  background: transparent;
+}
+
+.mega-eval-badge.is-design {
+  border-color: rgba(124, 224, 195, 0.42);
+  color: var(--mint);
+  background: var(--mint-soft);
+}
+
+.evals-mega-foot {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.mega-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.14s ease;
+}
+
+.mega-view-all:hover {
+  color: var(--text);
+}
+
+@media (max-width: 900px) {
+  .nav-mega-wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .evals-mega-panel {
+    position: static;
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    box-shadow: none;
+    margin-top: 8px;
+  }
+
+  .evals-mega-inner {
+    padding: 12px 14px;
+  }
+
+  .evals-mega-cols {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .mega-eval-link {
+    margin: 0;
+    padding: 9px 6px;
+  }
+
+  .mega-eval-title {
+    font-size: 0.96rem;
+  }
+
+  .evals-mega-foot {
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+}

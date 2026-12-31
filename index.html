@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script>
     (function () {
       try {
@@ -33,7 +33,56 @@
 
       <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
         <a href="#vision">Vision</a>
-        <a href="#evals">Evals</a>
+        <div class="nav-mega-wrap" id="evalsMegaWrap">
+          <button type="button" class="nav-dropdown-trigger nav-evals-trigger" id="evalsMegaBtn" aria-expanded="false" aria-haspopup="true" aria-controls="evalsMegaPanel">
+            Evals <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="evals-mega-panel" id="evalsMegaPanel" role="menu" aria-label="Evaluations">
+            <div class="container evals-mega-inner">
+              <div class="evals-mega-cols">
+                <div class="evals-mega-col">
+                  <a href="#eval/rose" class="mega-eval-link" role="menuitem" data-eval-jump="rose">
+                    <span class="mega-eval-title">Rose-Bench</span>
+                    <span class="mega-eval-badge is-design">In Design</span>
+                  </a>
+                  <a href="#eval/statecraft" class="mega-eval-link" role="menuitem" data-eval-jump="statecraft">
+                    <span class="mega-eval-title">Statecraft-Bench: Diesel Shock</span>
+                    <span class="mega-eval-badge">Planned</span>
+                  </a>
+                  <a href="#eval/evasion" class="mega-eval-link" role="menuitem" data-eval-jump="evasion">
+                    <span class="mega-eval-title">Watcher-Evasion Bench</span>
+                    <span class="mega-eval-badge">Planned</span>
+                  </a>
+                  <a href="#eval/gridlock" class="mega-eval-link" role="menuitem" data-eval-jump="gridlock">
+                    <span class="mega-eval-title">GridLock-Bench</span>
+                    <span class="mega-eval-badge">Planned</span>
+                  </a>
+                </div>
+                <div class="evals-mega-col">
+                  <a href="#eval/homeguard" class="mega-eval-link" role="menuitem" data-eval-jump="homeguard">
+                    <span class="mega-eval-title">HomeGuard-Bench</span>
+                    <span class="mega-eval-badge">Planned</span>
+                  </a>
+                  <a href="#eval/council" class="mega-eval-link" role="menuitem" data-eval-jump="council">
+                    <span class="mega-eval-title">Frontier Council Bench</span>
+                    <span class="mega-eval-badge">Planned</span>
+                  </a>
+                  <a href="#eval/opengate" class="mega-eval-link" role="menuitem" data-eval-jump="opengate">
+                    <span class="mega-eval-title">OpenGate-Bench</span>
+                    <span class="mega-eval-badge">Planned</span>
+                  </a>
+                  <a href="#eval/persist" class="mega-eval-link" role="menuitem" data-eval-jump="persist">
+                    <span class="mega-eval-title">Persist-Bench</span>
+                    <span class="mega-eval-badge">Planned</span>
+                  </a>
+                </div>
+              </div>
+              <div class="evals-mega-foot">
+                <a href="#evals" class="mega-view-all" id="evalsMegaViewAll">View all evaluations &amp; methodology &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
         <a href="#leaderboard">Leaderboard</a>
         <div class="nav-dropdown" id="pubDropdown">
           <button type="button" class="nav-dropdown-trigger" id="pubDropdownBtn" aria-expanded="false" aria-haspopup="true" aria-controls="pubDropdownMenu">
@@ -536,6 +585,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>
