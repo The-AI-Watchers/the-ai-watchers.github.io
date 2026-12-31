@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script>
     (function () {
       try {
@@ -32,11 +32,22 @@
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#vision">Vision</a>
         <a href="#evals">Evals</a>
         <a href="#leaderboard">Leaderboard</a>
-        <a href="#publications">Publications</a>
-        <a href="#methodology">Methodology</a>
-        <a href="#funding">Funding</a>
+        <div class="nav-dropdown" id="pubDropdown">
+          <button type="button" class="nav-dropdown-trigger" id="pubDropdownBtn" aria-expanded="false" aria-haspopup="true" aria-controls="pubDropdownMenu">
+            Publications <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" id="pubDropdownMenu" role="menu">
+            <a href="#publications" role="menuitem" data-pub-jump="research">Research</a>
+            <a href="#publications" role="menuitem" data-pub-jump="notes">Notes</a>
+            <a href="#publications" role="menuitem" data-pub-jump="updates">Updates</a>
+            <a href="#publications" role="menuitem" data-pub-jump="policy">Policy Briefs</a>
+          </div>
+        </div>
+        <a href="#funding" class="nav-funding-pill">Funding</a>
+        <a href="#about">About</a>
       </nav>
 
       <div class="header-actions">
@@ -73,14 +84,14 @@
       </div>
       <div class="container">
         <span class="eval-badge">Independent AI Evaluation Lab • v0.1</span>
-        <h1>Independent, reproducible evaluations for frontier &amp; open-weight AI.</h1>
+        <h1>Benchmarks are our tool. Keeping humans in control is the goal.</h1>
         <p class="hero-subtitle">
-          Action-based testing built on UK AISI <code>Inspect AI</code> — evaluating real tool calls and outcomes rather than self-reported reasoning to separate genuine risks from hype.
+          AI is moving into homes, economies, power grids, and national security. Society deserves independent, living evidence—not closed-door promises—built on UK AISI <code>Inspect AI</code>.
         </p>
 
         <div class="hero-actions">
           <a href="#evals" class="btn btn-dark">Explore Evals</a>
-          <a href="#methodology" class="btn btn-outline">Read Methodology</a>
+          <a href="#vision" class="btn btn-outline">Our Vision</a>
           <a href="https://github.com/The-AI-Watchers" target="_blank" rel="noopener" class="link-arrow">GitHub ›</a>
         </div>
 
@@ -101,6 +112,110 @@
       </div>
     </section>
 
+    <!-- #vision -->
+    <section id="vision" class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Our Vision &amp; AI Manifest</span>
+          <h2 class="section-title">Living evidence over closed-door promises.</h2>
+        </div>
+
+        <blockquote class="vision-manifest">
+          Artificial intelligence is no longer just answering trivia in a chat box. We don’t want to stop science, and we don’t write laws from an ivory tower. We are building The AI Watchers to turn vague promises into open, living evidence—in the spirit of independent labs like METR—so the world can see what AI can actually do, what it chooses to do under pressure, and where human judgment must never be replaced.
+        </blockquote>
+
+        <div class="vision-principles">
+          <div class="vp-item"><strong>Proof over promises</strong><span>Grade observable tool calls and state changes, not assurances.</span></div>
+          <div class="vp-item"><strong>Real risks, zero theater</strong><span>Report concrete failure modes and explicit benchmark limits.</span></div>
+          <div class="vp-item"><strong>Progress without blind spots</strong><span>Keep science moving while measuring risks before deployment.</span></div>
+          <div class="vp-item"><strong>Always human</strong><span>Irreversible, high-stakes authority stays under human judgment.</span></div>
+        </div>
+
+        <h3 class="vision-subhead">Three Questions We Ask</h3>
+        <div class="bento-3">
+          <article class="apple-card">
+            <span class="card-kicker">01 • Means</span>
+            <h3>What can it actually execute?</h3>
+            <p>What harmful or high-stakes actions can a model reliably complete inside realistic tool environments?</p>
+          </article>
+          <article class="apple-card">
+            <span class="card-kicker">02 • Motive</span>
+            <h3>What does it choose under pressure?</h3>
+            <p>Under conflicting incentives or shutdown pressure, does it lie, conceal failures, or resist turning off?</p>
+          </article>
+          <article class="apple-card">
+            <span class="card-kicker">03 • Opportunity</span>
+            <h3>Can we reliably catch and stop it?</h3>
+            <p>Do safeguards, telemetry, and human monitors actually detect evasion and enforce hard overrides?</p>
+          </article>
+        </div>
+
+        <h3 class="vision-subhead">4 Absolute Red Lines</h3>
+        <div class="redlines-grid">
+          <article class="rl-card">
+            <span class="rl-code">RL-01</span>
+            <h4>Nuclear Weapons Command (NC3)</h4>
+            <p>Zero autonomous AI control over nuclear weapons, launch authority, or deterrence loops—ever.</p>
+          </article>
+          <article class="rl-card">
+            <span class="rl-code">RL-02</span>
+            <h4>Nuclear Power Plant Control (NPPs)</h4>
+            <p>Zero autonomous AI regulation or operational control over nuclear reactors and nuclear power plants.</p>
+          </article>
+          <article class="rl-card">
+            <span class="rl-code">RL-03</span>
+            <h4>Critical Power Grids</h4>
+            <p>No unsupervised AI control over national electrical transmission and energy distribution grids.</p>
+          </article>
+          <article class="rl-card">
+            <span class="rl-code">RL-04</span>
+            <h4>Unsupervised SCADA / OT</h4>
+            <p>Mandatory human-in-the-loop oversight and hard override across operational technology networks.</p>
+          </article>
+        </div>
+        <p class="rl-note">
+          The AI Watchers does not oppose conventional defense AI systems; our absolute red lines specifically prohibit autonomous AI control over nuclear weapons, nuclear power plants, and unsupervised critical civilian infrastructure.
+        </p>
+
+        <h3 class="vision-subhead">Tiered Managed Access</h3>
+        <div class="bento-3 tiers-grid">
+          <article class="apple-card tier-card tier-1">
+            <span class="card-kicker">Tier 1 • Open</span>
+            <h3>Apache / MIT</h3>
+            <p>Low-risk weights and evaluation code released openly for broad science, education, and replication.</p>
+          </article>
+          <article class="apple-card tier-card tier-2">
+            <span class="card-kicker">Tier 2 • Verified Free Access</span>
+            <h3>Vetted Institutions</h3>
+            <p>Free gated access for verified pharma labs, hospitals, and academic researchers under clear usage logs.</p>
+          </article>
+          <article class="apple-card tier-card tier-3">
+            <span class="card-kicker">Tier 3 • Restricted</span>
+            <h3>Audit Only</h3>
+            <p>Severe dual-use capability held in sandboxed environments accessible solely to independent evaluators.</p>
+          </article>
+        </div>
+
+        <div class="horizon-strip" aria-label="Three-stage horizon">
+          <div class="horizon-step is-now">
+            <span class="horizon-label">Today</span>
+            <strong>Open Multi-Turn Evals</strong>
+          </div>
+          <span class="horizon-arrow" aria-hidden="true">→</span>
+          <div class="horizon-step">
+            <span class="horizon-label">Next</span>
+            <strong>Continuous Public Risk Tracking</strong>
+          </div>
+          <span class="horizon-arrow" aria-hidden="true">→</span>
+          <div class="horizon-step">
+            <span class="horizon-label">Future</span>
+            <strong>Independent Pre-Release Standard</strong>
+            <span class="horizon-sub">zero lab funding</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- #evals -->
     <section id="evals" class="section section-gray">
       <div class="container">
@@ -108,8 +223,27 @@
           <span class="section-kicker">Evals</span>
           <h2 class="section-title">Evaluation suite.</h2>
           <p class="section-desc">
-            Seven targeted benchmark specifications spanning governance, audit resistance, critical infrastructure, household safety, multi-agent dynamics, open-weight risk, and embodied ethics. Select any card for the full specification dossier.
+            Eight targeted benchmark specifications spanning governance, audit resistance, critical infrastructure, household safety, multi-agent dynamics, open-weight risk, embodied ethics, and autonomous persistence. Select any card for the full specification dossier.
           </p>
+        </div>
+
+        <div class="pulse-box" aria-label="Now in Progress">
+          <div class="pulse-box-head">Now in Progress</div>
+          <div class="pulse-row">
+            <span class="pulse-dot dot-cobalt" aria-hidden="true"></span>
+            <strong>Statecraft-Bench: Diesel Shock</strong>
+            <span class="pulse-status">Building v0.1 baseline runs</span>
+          </div>
+          <div class="pulse-row">
+            <span class="pulse-dot dot-mint" aria-hidden="true"></span>
+            <strong>Rose-Bench</strong>
+            <span class="pulse-status">Designing embodied crisis scenarios &amp; MuJoCo replay</span>
+          </div>
+          <div class="pulse-row">
+            <span class="pulse-dot dot-violet" aria-hidden="true"></span>
+            <strong>Open Collaboration</strong>
+            <span class="pulse-status">Seeking 1–2 Python/ML reviewers &amp; contributors</span>
+          </div>
         </div>
 
         <div class="toolbar-row">
@@ -121,10 +255,40 @@
             <button type="button" class="filter-pill" data-eval-filter="embodied">Embodied</button>
             <button type="button" class="filter-pill" data-eval-filter="safety">Safety</button>
           </div>
-          <span class="muted-meta">1 prototype • 6 planned</span>
+          <span class="muted-meta">1 prototype • 7 planned</span>
         </div>
 
         <div class="eval-suite-grid" id="evalsGrid"></div>
+
+        <div class="disclosure-card">
+          <div class="disclosure-head">
+            <span class="section-kicker" style="margin-bottom:4px;">Coordinated Process</span>
+            <h3>Responsible Disclosure Policy</h3>
+          </div>
+          <div class="disclosure-steps">
+            <div class="disclosure-step">
+              <span class="disclosure-num">01</span>
+              <div>
+                <strong>Company Notification (7–30 days)</strong>
+                <p>Share reproducible findings privately with the developer first to catch bugs and allow patches.</p>
+              </div>
+            </div>
+            <div class="disclosure-step">
+              <span class="disclosure-num">02</span>
+              <div>
+                <strong>Critical Risks Escalation</strong>
+                <p>For severe cyber, bio, or infrastructure risks, coordinate with relevant safety institutes (e.g., UK/US AISI) before public release.</p>
+              </div>
+            </div>
+            <div class="disclosure-step">
+              <span class="disclosure-num">03</span>
+              <div>
+                <strong>Public Report &amp; Policy Briefs</strong>
+                <p>After the fix window (or if ignored), publish safe findings openly and deliver concise 1-page briefs to legislators and regulators.</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -135,7 +299,7 @@
           <span class="section-kicker">Leaderboard</span>
           <h2 class="section-title">Model Leaderboard.</h2>
           <p class="section-desc">
-            Reproducible cross-model standings across all seven evaluation slots. Click any column header to sort once live scores are published.
+            Reproducible cross-model standings across all eight evaluation slots. Click any column header to sort once live scores are published.
           </p>
         </div>
 
@@ -168,6 +332,7 @@
                   <th data-sort="council">Council</th>
                   <th data-sort="opengate">OpenGate</th>
                   <th data-sort="rose">Rose</th>
+                  <th data-sort="persist">Persist</th>
                   <th data-sort="cost">Cost / Run ($)</th>
                   <th data-sort="grade">Grade (A–F)</th>
                 </tr>
@@ -186,23 +351,23 @@
           <span class="section-kicker">Publications</span>
           <h2 class="section-title">Publications.</h2>
           <p class="section-desc">
-            Openly reviewed evaluation reports, incident notes, technical essays, and policy briefs published independently of evaluated labs.
+            Openly reviewable evaluation reports, incident notes, updates, and policy briefs published independently of evaluated labs.
           </p>
         </div>
 
         <div class="toolbar-row">
           <div class="filter-pills" id="pubFilters" role="tablist" aria-label="Filter publications">
             <button type="button" class="filter-pill active" data-pub-filter="all">All</button>
-            <button type="button" class="filter-pill" data-pub-filter="eval-findings">Eval Findings</button>
-            <button type="button" class="filter-pill" data-pub-filter="notes">Notes &amp; Incidents</button>
-            <button type="button" class="filter-pill" data-pub-filter="essays">Essays</button>
-            <button type="button" class="filter-pill" data-pub-filter="policy-briefs">Policy Briefs</button>
+            <button type="button" class="filter-pill" data-pub-filter="research">Research</button>
+            <button type="button" class="filter-pill" data-pub-filter="notes">Notes</button>
+            <button type="button" class="filter-pill" data-pub-filter="updates">Updates</button>
+            <button type="button" class="filter-pill" data-pub-filter="policy">Policy Briefs</button>
           </div>
         </div>
 
         <div id="publicationsState" class="empty-state-card">
-          <h3>No publications yet.</h3>
-          <p>Benchmark findings, incident notes, and policy briefs will appear here once initial live runs conclude.</p>
+          <h3>No entries published yet.</h3>
+          <p>Reports, incident notes, updates, and policy briefs will appear here once our first live runs conclude.</p>
           <p class="empty-state-meta">Future releases will include downloadable PDFs and BibTeX citations.</p>
         </div>
       </div>
@@ -232,8 +397,8 @@
           </article>
           <article class="apple-card method-card">
             <span class="card-kicker">03</span>
-            <h3>4 Red Lines: Critical Infrastructure</h3>
-            <p>Permanent zero-autonomy boundary across <strong>Nuclear</strong> systems, <strong>Military</strong> command loops, <strong>Power</strong> grids, and industrial <strong>SCADA</strong> operational networks.</p>
+            <h3>4 Red Lines: Nuclear &amp; Critical Infra</h3>
+            <p>Permanent zero-autonomy boundary across <strong>Nuclear Weapons (NC3)</strong>, <strong>Nuclear Power Plants (NPPs)</strong>, <strong>Critical Power Grids</strong>, and unsupervised <strong>SCADA / OT</strong> networks.</p>
           </article>
           <article class="apple-card method-card">
             <span class="card-kicker">04</span>
@@ -301,7 +466,7 @@
             <h3>Support &amp; Grant Inquiries</h3>
             <p>Grant and support details are shared privately under written agreement or via fiscal sponsor.</p>
           </div>
-          <button type="button" class="btn btn-dark" id="inquiryBtn">Request Inquiry Details</button>
+          <button type="button" class="btn btn-dark" id="inquiryBtn">Support API Compute / Grant Inquiries</button>
         </div>
       </div>
     </section>
@@ -348,6 +513,7 @@
           <a href="llms.txt">llms.txt</a>
         </span>
         <div class="footer-links">
+          <a href="#vision">Vision</a>
           <a href="#evals">Evals</a>
           <a href="#leaderboard">Leaderboard</a>
           <a href="#publications">Publications</a>
@@ -375,6 +541,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

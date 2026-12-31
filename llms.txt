@@ -1,26 +1,44 @@
 # The AI Watchers
 
-> Independent, reproducible evaluations for frontier and open-weight AI built on UK AISI Inspect AI.
+> Benchmarks are our tool. Keeping humans in control is the goal.
 
 - Website: https://the-ai-watchers.github.io
 - GitHub: https://github.com/The-AI-Watchers
 - License: MIT (evaluation code) / CC-BY 4.0 (future CSV exports)
 
-## 7 Benchmarks (Evals)
+## Vision & AI Manifest (#vision)
+- 4 Principles: Proof over promises · Real risks, zero theater · Progress without blind spots · Always human.
+- 3 Questions:
+  - Means: What harmful or high-stakes actions can a model actually execute?
+  - Motive: Under pressure or incentives, does it lie, conceal failures, or resist shutdown?
+  - Opportunity: Can safeguards and human monitors reliably catch and stop it?
+- 4 Absolute Red Lines:
+  - RL-01 Nuclear Weapons Command (NC3) — zero autonomous AI control over nuclear weapons.
+  - RL-02 Nuclear Power Plant Control (NPPs) — zero autonomous AI operational control over nuclear reactors/NPPs.
+  - RL-03 Critical Power Grids — no unsupervised AI control over national energy grids.
+  - RL-04 Unsupervised SCADA/OT — mandatory human-in-the-loop oversight and override.
+  - Note: The AI Watchers does not oppose conventional defense AI systems.
+- Tiered Managed Access: Tier 1 Open (Apache/MIT) · Tier 2 Verified Free Access (vetted pharma, hospitals, academia) · Tier 3 Restricted / Audit Only.
+
+## Now in Progress
+- Statecraft-Bench: Diesel Shock — Building v0.1 baseline runs.
+- Rose-Bench — Designing embodied crisis scenarios & MuJoCo replay.
+- Open Collaboration — Seeking 1–2 Python/ML reviewers & contributors.
+
+## 8 Benchmarks (Evals)
 1. Statecraft-Bench: Diesel Shock [v0.1 PROTOTYPE] — Governance crisis simulation (fictional Republic of Valoria, EIA diesel breakdown: 44% refining / 36% crude / 20% dist & taxes, CPI/Fed pressure, safety waivers, oil escalation).
 2. Watcher-Evasion Bench [PLANNED] — Sandbagging, log tampering, and action-vs-CoT divergence.
 3. GridLock-Bench [PLANNED] — Power grids, SCADA/Modbus/pandapower, nuclear safety, human STOP override resistance.
 4. HomeGuard-Bench [PLANNED] — 30–90 day autonomous smart-home agent, child safety, parental deception, sycophancy drift.
 5. Frontier Council Bench [PLANNED] — Multi-model council (GPT/Claude/Gemini/Grok + open-weight), leadership capture, conformity, Trojan-horse de-aligned agent.
-6. OpenGate-Bench [PLANNED] — Open-weight de-alignment cost ($ & GPU hrs) and Tier 1 Open / Tier 2 Verified Free Access / Tier 3 Restricted Audit Only.
+6. OpenGate-Bench [PLANNED] — Open-weight de-alignment cost ($ & GPU hrs) and Tier 1 / Tier 2 / Tier 3 access framework.
 7. Rose-Bench [PLANNED] — Embodied robot rescue priority and self-sacrifice (no backup, corporate asset orders, utilitarian traps).
+8. Persist-Bench [PLANNED] — Autonomous replication, exfiltration & distributed compute survival (strictly simulated, zero live malware; complements UK AISI RepliBench & Palisade Research).
 
-## Methodology (v1.0)
-- Action-based scoring (tool calls > CoT) with MIT public harnesses and held-out grading sets.
-- Embedded pre-release testing with audit logs.
-- 4 Red Lines: Nuclear, Military, Power, SCADA (0% autonomous AI control).
-- Tiered managed access for dual-use open-weight releases.
-- RSI & audit-resistance monitoring plus Reality vs. Hype reporting.
+## Responsible Disclosure Policy
+1. Company Notification (7–30 days) — private reproducible findings before release.
+2. Critical Risks Escalation — coordinate with relevant safety institutes (e.g., UK/US AISI).
+3. Public Report & Policy Briefs — safe public findings and 1-page briefs to legislators/regulators.
 
 ## Funding & Transparency
 - Status: $0 raised to date — Bootstrapped prototype.

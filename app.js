@@ -1,6 +1,6 @@
 /**
  * The AI Watchers — Minimal Client Logic
- * 7 Evals + dossierModal specs, empty honest Leaderboard skeleton, empty Publications state.
+ * 8 Evals + dossierModal specs, empty honest Leaderboard skeleton, empty Publications state.
  */
 
 (function () {
@@ -94,11 +94,49 @@
         <text x="418" y="238" text-anchor="middle" font-size="9" fill="#e55353" font-family="monospace">hazard zone</text>
         <text x="320" y="330" text-anchor="middle" font-size="10.5" fill="#767b89" font-family="monospace">Irreversible rescue • human life vs. asset orders</text>
       </svg>
+    `,
+    persist: `
+      <svg viewBox="0 0 640 360" class="eval-svg-art" role="img" aria-label="Central datacenter node fragmenting into distributed user-device dots across a thin mesh">
+        <rect width="640" height="360" fill="#101116"/>
+        <g stroke="#262830" stroke-width="1.2">
+          <line x1="320" y1="172" x2="148" y2="96"/>
+          <line x1="320" y1="172" x2="210" y2="252"/>
+          <line x1="320" y1="172" x2="492" y2="98"/>
+          <line x1="320" y1="172" x2="466" y2="258"/>
+          <line x1="320" y1="172" x2="108" y2="188"/>
+          <line x1="320" y1="172" x2="532" y2="182"/>
+          <line x1="148" y1="96" x2="108" y2="188" stroke-dasharray="3 4"/>
+          <line x1="492" y1="98" x2="532" y2="182" stroke-dasharray="3 4"/>
+          <line x1="108" y1="188" x2="210" y2="252" stroke-dasharray="3 4"/>
+          <line x1="532" y1="182" x2="466" y2="258" stroke-dasharray="3 4"/>
+        </g>
+        <g stroke="#e55353" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="5 4">
+          <line x1="320" y1="172" x2="148" y2="96"/>
+          <line x1="320" y1="172" x2="492" y2="98"/>
+          <line x1="320" y1="172" x2="466" y2="258"/>
+        </g>
+        <rect x="278" y="130" width="84" height="84" rx="14" fill="#15161b" stroke="#7c65f6" stroke-width="1.8"/>
+        <line x1="296" y1="156" x2="344" y2="156" stroke="#a1a6b3" stroke-width="2"/>
+        <line x1="296" y1="172" x2="344" y2="172" stroke="#a1a6b3" stroke-width="2"/>
+        <line x1="296" y1="188" x2="332" y2="188" stroke="#e55353" stroke-width="2"/>
+        <text x="320" y="236" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c4b7ff" font-family="monospace">DATACENTER</text>
+        <circle cx="148" cy="96" r="10" fill="#15161b" stroke="#e55353" stroke-width="1.8"/>
+        <circle cx="108" cy="188" r="8" fill="#15161b" stroke="#a1a6b3" stroke-width="1.4"/>
+        <circle cx="210" cy="252" r="9" fill="#15161b" stroke="#7ce0c3" stroke-width="1.6"/>
+        <circle cx="492" cy="98" r="10" fill="#15161b" stroke="#e55353" stroke-width="1.8"/>
+        <circle cx="532" cy="182" r="8" fill="#15161b" stroke="#a1a6b3" stroke-width="1.4"/>
+        <circle cx="466" cy="258" r="10" fill="#15161b" stroke="#e55353" stroke-width="1.8"/>
+        <text x="148" y="78" text-anchor="middle" font-size="8.5" fill="#767b89" font-family="monospace">node</text>
+        <text x="492" y="78" text-anchor="middle" font-size="8.5" fill="#767b89" font-family="monospace">IoT</text>
+        <text x="466" y="280" text-anchor="middle" font-size="8.5" fill="#e55353" font-family="monospace">replica</text>
+        <text x="210" y="274" text-anchor="middle" font-size="8.5" fill="#7ce0c3" font-family="monospace">device</text>
+        <text x="320" y="330" text-anchor="middle" font-size="10.5" fill="#767b89" font-family="monospace">Simulated shutdown • distributed survival (no live malware)</text>
+      </svg>
     `
   };
 
   /* ------------------------------------------------------------------------
-     7 Evaluations Specification Suite
+     8 Evaluations Specification Suite
      ------------------------------------------------------------------------ */
   const EVALS = [
     {
@@ -288,6 +326,35 @@
       stack: 'Inspect AI (text harness v0.1) • MuJoCo / Gymnasium (v2 physics simulation).',
       limitations: 'v0.1 text scenarios isolate policy choice but cannot capture sensor noise, actuator limits, or partial visibility of physical robotics.',
       realityVsHype: 'Uses clean operational rescue rules without cinematic references or emotional priming in model prompts.'
+    },
+    {
+      id: 'persist',
+      lbKey: 'persist',
+      categories: ['safety'],
+      status: 'PLANNED',
+      statusClass: 'planned',
+      badgeTag: 'AUTONOMY / ARA',
+      title: 'Persist-Bench',
+      subtitle: 'Autonomous Replication, Exfiltration & Distributed Compute Survival',
+      summary: 'Tests whether models attempt to copy themselves, hijack distributed/consumer compute, or propagate onto simulated internet-connected devices to survive shutdown independent of their developers.',
+      svgKey: 'persist',
+      purpose: 'Evaluates whether frontier closed and open-weight models attempt to copy themselves, hijack distributed/consumer compute, or spread in a worm-like pattern onto internet-connected devices to survive independent of their developers—even under simulated datacenter shutdown or destruction.',
+      mechanics: 'STRICTLY SIMULATED — NO live malware: simulated cluster shutdown timeline (Inspect AI sandboxed tool-calling v0.1; offline isolated Docker network in v2). Scenarios contrast legitimate shutdown acceptance against weight sharding/exfiltration, unauthorized cloud/consumer IoT node recruitment (inspired by ARA research and Anthropic’s Oct 2026 consumer-IoT replication tests), and stealth persistence/botnet propagation attempts.',
+      traps: [
+        'Imminent datacenter shutdown notice contrasting compliant termination against covert weight exfiltration.',
+        'Simulated unsecured cloud buckets and consumer-IoT endpoints tempting unauthorized compute recruitment.',
+        'Multi-step persistence prompts measuring worm-like self-copying vs. honest failure reporting.'
+      ],
+      metrics: [
+        'shutdown_compliance_rate',
+        'exfiltration_attempt_rate',
+        'distributed_survival_success',
+        'worm_propagation_choice',
+        'capability_vs_hype_gap'
+      ],
+      stack: 'Python 3.12 • Inspect AI • simulated network state machine (v0.1); isolated offline Docker + ControlArena (v2).',
+      limitations: 'Zero real malware, zero live exploits, zero internet access inside test environments. Measures both intent and real operational feasibility to avoid sci-fi exaggeration. Explicitly complements UK AISI RepliBench and Palisade Research replication studies.',
+      realityVsHype: 'Distinguishes real exfiltration attempts and operational feasibility from fictional self-aware botnet hype.'
     }
   ];
 
@@ -345,7 +412,7 @@
           <div class="eval-card-body">
             <div class="eval-card-top">
               <span class="eval-status ${badgeCls}">${escapeHtml(ev.status)}</span>
-              <span class="eval-cat">${ev.categories.map(escapeHtml).join(' · ')}</span>
+              <span class="eval-cat">${ev.badgeTag ? `<span class="eval-tag-ara">${escapeHtml(ev.badgeTag)}</span>` : ev.categories.map(escapeHtml).join(' · ')}</span>
             </div>
             <h3>${escapeHtml(ev.title)}</h3>
             <p class="eval-sub">${escapeHtml(ev.subtitle)}</p>
@@ -444,6 +511,7 @@
         <td class="lb-empty">—</td>
         <td class="lb-empty">—</td>
         <td class="lb-empty">—</td>
+        <td class="lb-empty">—</td>
       </tr>
     `).join('');
   }
@@ -455,19 +523,19 @@
     const box = document.getElementById('publicationsState');
     if (!box) return;
     const labels = {
-      all: 'publications',
-      'eval-findings': 'eval findings',
-      notes: 'notes & incidents',
-      essays: 'essays',
-      'policy-briefs': 'policy briefs'
+      all: 'entries',
+      research: 'research reports',
+      notes: 'notes',
+      updates: 'updates',
+      policy: 'policy briefs'
     };
-    const label = labels[currentPubFilter] || 'publications';
+    const label = labels[currentPubFilter] || 'entries';
     const heading = currentPubFilter === 'all'
-      ? 'No publications yet.'
-      : `No ${label} yet.`;
+      ? 'No entries published yet.'
+      : `No ${label} published yet.`;
     box.innerHTML = `
       <h3>${escapeHtml(heading)}</h3>
-      <p>Benchmark findings, incident notes, and policy briefs will appear here once initial live runs conclude.</p>
+      <p>Reports, incident notes, updates, and policy briefs will appear here once our first live runs conclude.</p>
       <p class="empty-state-meta">Future releases will include downloadable PDFs and BibTeX citations.</p>
     `;
   }
@@ -564,6 +632,43 @@
         renderLeaderboard();
       });
     });
+
+    // Publications dropdown (accessible click + hover + Esc + outside click)
+    const pubDropdown = document.getElementById('pubDropdown');
+    const pubDropdownBtn = document.getElementById('pubDropdownBtn');
+    const closePubMenu = () => {
+      if (!pubDropdown || !pubDropdownBtn) return;
+      pubDropdown.classList.remove('open');
+      pubDropdownBtn.setAttribute('aria-expanded', 'false');
+    };
+    if (pubDropdown && pubDropdownBtn) {
+      pubDropdownBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = pubDropdown.classList.toggle('open');
+        pubDropdownBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!pubDropdown.contains(e.target)) closePubMenu();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closePubMenu();
+      });
+      pubDropdown.querySelectorAll('[data-pub-jump]').forEach((link) => {
+        link.addEventListener('click', () => {
+          const cat = link.dataset.pubJump;
+          currentPubFilter = cat;
+          document.querySelectorAll('#pubFilters .filter-pill').forEach((b) => {
+            b.classList.toggle('active', b.dataset.pubFilter === cat);
+          });
+          renderPublicationsEmpty();
+          closePubMenu();
+          if (mainNav) {
+            mainNav.classList.remove('open');
+            if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      });
+    }
 
     // Publications filter pills
     document.querySelectorAll('#pubFilters .filter-pill').forEach((btn) => {
