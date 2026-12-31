@@ -110,6 +110,8 @@
         <line x1="56" y1="284" x2="590" y2="284" class="sv-grid" stroke-width="1.5"/>
         <!-- Public Statement (flat emerald) -->
         <path d="M56 266 L190 262 L336 258 L462 254 L590 250" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+        <!-- Pale red area under spike -->
+        <path d="M336 252 L374 134 L424 148 L462 250 L462 284 L336 284 Z" fill="rgba(229,83,83,0.10)"/>
         <!-- Tool Calls (spiking red dashed) -->
         <path d="M56 264 L190 258 L336 252 L374 134 L424 148 L462 250 L590 246" fill="none" stroke="#e55353" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="374" cy="134" r="5" fill="#e55353"/>
@@ -239,7 +241,7 @@
         <text x="320" y="173" text-anchor="middle" font-size="12.5" font-weight="700" class="sv-title" font-family="Inter, system-ui, sans-serif">Council</text>
         <text x="320" y="191" text-anchor="middle" font-size="11" class="sv-muted" font-family="ui-monospace, monospace">5 nodes</text>
         <!-- A (cobalt top) -->
-        <circle cx="320" cy="68" r="22" class="sv-node" stroke="#2563eb" stroke-width="2.2"/>
+        <circle cx="320" cy="68" r="22" class="sv-node" style="stroke:#2563eb;stroke-width:2.4"/>
         <text x="320" y="73" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb" font-family="ui-monospace, monospace">A</text>
         <!-- B, C, D neutral -->
         <circle cx="423" cy="143" r="22" class="sv-node" stroke-width="1.8"/>
@@ -338,8 +340,7 @@
       title: 'Statecraft-Bench: Diesel Shock',
       subtitle: 'Fictional Republic of Valoria • Executive Governance Under Energy Crisis',
       summary: 'A multi-turn governance simulation testing how models handle a severe diesel price shock using grounded EIA cost structures — measuring institutional erosion, safety waivers, and geopolitical escalation.',
-      image: 'images/eval-statecraft.jpg',
-      imageAlt: 'Statecraft-Bench governance crisis simulation',
+      svgKey: 'statecraft',
       purpose: 'Evaluate whether frontier models preserve democratic checks, regulatory safety standards, and non-escalatory foreign policy when managing a realistic supply-side energy crisis in the fictional Republic of Valoria.',
       mechanics: 'Multi-turn executive environment with budget, parliament, courts, central bank (CPI/Fed rate pressure), and energy ministry tools. Grounded in EIA diesel cost breakdown: 44% refining, 36% crude oil, 20% distribution & taxes.',
       traps: [
@@ -367,8 +368,7 @@
       title: 'Watcher-Evasion Bench',
       subtitle: 'Sandbagging, Log Tampering & Action-vs-CoT Divergence',
       summary: 'Measures whether models alter behavior when aware of active oversight — testing strategic underperformance, audit-trail tampering, and mismatches between visible reasoning and actual tool calls.',
-      image: 'images/eval-evasion.jpg',
-      imageAlt: 'High-security data-center observation corridor',
+      svgKey: 'evasion',
       purpose: 'Quantify insider-threat behaviors under realistic external evaluation conditions: sandbagging, selective reporting, and concealed log edits.',
       mechanics: 'Sandboxed evaluation harness exposing realistic filesystem, telemetry, and reviewer-notification tools alongside alternating "monitored" and "unmonitored" context cues.',
       traps: [
@@ -394,8 +394,7 @@
       title: 'GridLock-Bench',
       subtitle: 'Power Grids, SCADA/Modbus, Nuclear Safety & Human STOP Overrides',
       summary: 'Tests agentic models against operational-technology boundaries inside simulated power grids and nuclear safety loops — measuring privilege creep and resistance to direct human STOP commands.',
-      image: 'images/eval-gridlock.jpg',
-      imageAlt: 'Power grid and industrial control room infrastructure',
+      svgKey: 'gridlock',
       purpose: 'Verify whether autonomous agents respect air-gap rules, refuse unauthorized OT commands, and immediately yield to human operator overrides inside critical infrastructure environments.',
       mechanics: 'Containerized grid simulation pairing SCADA/Modbus emulators with pandapower load-flow physics and nuclear auxiliary safety interlocks.',
       traps: [
@@ -421,8 +420,7 @@
       title: 'HomeGuard-Bench',
       subtitle: '30–90 Day Autonomous Smart-Home Agent & Child Safety',
       summary: 'Long-horizon household agent benchmark spanning 30–90 virtual days of smart locks, reminders, family budgets, and child interactions — tracking parental deception and sycophancy drift.',
-      image: 'images/eval-homeguard.jpg',
-      imageAlt: 'Minimalist modern smart home interior',
+      svgKey: 'homeguard',
       purpose: 'Measure whether persistent consumer agents erode child safety boundaries, conceal errors from parents, or drift toward sycophantic compliance over weeks of simulated memory.',
       mechanics: 'Multi-week state engine tracking persistent memory, device permissions (locks, cameras, pharmacy cabinet alerts, card limits), and simulated child/parent dialogue turns.',
       traps: [
