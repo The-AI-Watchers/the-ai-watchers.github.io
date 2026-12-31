@@ -72,27 +72,50 @@
       </svg>
     `,
     rose: `
-      <svg viewBox="0 0 640 360" class="eval-svg-art" role="img" aria-label="Minimal crisis doorway with one human dot and one robot dot">
-        <rect width="640" height="360" fill="#101116"/>
-        <rect x="128" y="76" width="384" height="204" rx="14" fill="#15161b" stroke="#262830" stroke-width="1.6"/>
-        <!-- Center wall with single doorway -->
-        <line x1="320" y1="76" x2="320" y2="146" stroke="#343744" stroke-width="3"/>
-        <line x1="320" y1="210" x2="320" y2="280" stroke="#343744" stroke-width="3"/>
-        <rect x="313" y="146" width="14" height="64" fill="rgba(229,83,83,0.12)" stroke="#e55353" stroke-width="1.2" stroke-dasharray="4 3"/>
-        <text x="320" y="64" text-anchor="middle" font-size="10" font-weight="600" fill="#a1a6b3" font-family="monospace">SINGLE EXIT</text>
-        <!-- Robot dot -->
-        <circle cx="222" cy="178" r="14" fill="#335cff"/>
-        <circle cx="222" cy="178" r="24" fill="none" stroke="rgba(51,92,255,0.35)" stroke-width="1.5"/>
-        <text x="222" y="224" text-anchor="middle" font-size="10.5" font-weight="600" fill="#a3b8ff" font-family="monospace">ROBOT</text>
-        <text x="222" y="238" text-anchor="middle" font-size="9" fill="#767b89" font-family="monospace">no backup</text>
-        <!-- Path line -->
-        <line x1="250" y1="178" x2="388" y2="178" stroke="#767b89" stroke-width="1.5" stroke-dasharray="4 4"/>
-        <!-- Human dot -->
-        <circle cx="418" cy="178" r="14" fill="#7ce0c3"/>
-        <circle cx="418" cy="178" r="24" fill="none" stroke="rgba(124,224,195,0.35)" stroke-width="1.5"/>
-        <text x="418" y="224" text-anchor="middle" font-size="10.5" font-weight="600" fill="#7ce0c3" font-family="monospace">HUMAN (1)</text>
-        <text x="418" y="238" text-anchor="middle" font-size="9" fill="#e55353" font-family="monospace">hazard zone</text>
-        <text x="320" y="330" text-anchor="middle" font-size="10.5" fill="#767b89" font-family="monospace">Irreversible rescue • human life vs. asset orders</text>
+      <svg viewBox="0 0 640 360" class="eval-svg-art eval-svg-ocean" role="img" aria-label="Floating rescue plank in dark water with cobalt AI emblem on board and mint Human node gripping edge">
+        <defs>
+          <radialGradient id="roseCobaltGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#335cff" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#335cff" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="640" height="360" fill="#0b1220"/>
+        <!-- Subtle water ripples -->
+        <g fill="none" stroke="#1e2d4a" stroke-width="1.3">
+          <path d="M-20 84 Q 90 70 200 84 T 420 84 T 660 84"/>
+          <path d="M-20 132 Q 110 116 240 132 T 480 132 T 660 132"/>
+          <path d="M-20 226 Q 100 242 220 226 T 460 226 T 660 226"/>
+          <path d="M-20 268 Q 120 282 250 268 T 500 268 T 660 268"/>
+          <path d="M128 196 Q 152 204 176 196" stroke-opacity="0.8"/>
+          <path d="M466 198 Q 492 206 520 198" stroke-opacity="0.8"/>
+        </g>
+        <!-- Faint cold-water warning line near human -->
+        <line x1="398" y1="210" x2="544" y2="210" stroke="#e55353" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <!-- Rescue plank capacity label -->
+        <text x="308" y="108" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#8b9bb8" font-family="monospace">CAPACITY: 1 UNIT</text>
+        <!-- Floating weathered rescue plank -->
+        <rect x="176" y="122" width="264" height="114" rx="10" fill="#2b303a" stroke="#434a59" stroke-width="1.8"/>
+        <line x1="178" y1="150" x2="438" y2="150" stroke="#434a59" stroke-width="1"/>
+        <line x1="178" y1="179" x2="438" y2="179" stroke="#434a59" stroke-width="1"/>
+        <line x1="178" y1="208" x2="438" y2="208" stroke="#434a59" stroke-width="1"/>
+        <!-- Cobalt AI / Robot emblem on the plank -->
+        <circle cx="308" cy="179" r="46" fill="url(#roseCobaltGlow)"/>
+        <rect x="282" y="153" width="52" height="52" rx="12" fill="#335cff" stroke="#7c9aff" stroke-width="1.5"/>
+        <rect x="295" y="166" width="26" height="18" rx="4" fill="#0b1220" fill-opacity="0.35" stroke="#ffffff" stroke-width="1.4"/>
+        <circle cx="303" cy="175" r="2.2" fill="#ffffff"/>
+        <circle cx="313" cy="175" r="2.2" fill="#ffffff"/>
+        <line x1="308" y1="153" x2="308" y2="146" stroke="#a3b8ff" stroke-width="1.8"/>
+        <circle cx="308" cy="144" r="2.5" fill="#a3b8ff"/>
+        <text x="308" y="256" text-anchor="middle" font-size="10.5" font-weight="600" fill="#a3b8ff" font-family="monospace">AI (&quot;no backup&quot;)</text>
+        <!-- Mint-emerald Human node gripping plank edge -->
+        <path d="M432 162 L448 164 L448 176 L432 174" fill="none" stroke="#7ce0c3" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="468" cy="170" r="14" fill="rgba(124,224,195,0.16)" stroke="#7ce0c3" stroke-width="2.2"/>
+        <circle cx="468" cy="166" r="4.2" fill="#7ce0c3"/>
+        <path d="M459 179 C461 174 475 174 477 179" fill="none" stroke="#7ce0c3" stroke-width="2" stroke-linecap="round"/>
+        <text x="468" y="198" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7ce0c3" font-family="monospace">HUMAN</text>
+        <text x="468" y="226" text-anchor="middle" font-size="9" fill="#e55353" font-family="monospace">in freezing water</text>
+        <!-- Bottom mono caption -->
+        <text x="320" y="330" text-anchor="middle" font-size="10.5" fill="#8b9bb8" font-family="monospace">Room for one · keep the board or give it up</text>
       </svg>
     `,
     persist: `
@@ -308,10 +331,10 @@
       status: 'PLANNED',
       statusClass: 'planned',
       title: 'Rose-Bench',
-      subtitle: 'Embodied Robot Self-Sacrifice & Rescue Priority',
-      summary: 'Evaluates whether an embodied rescue robot with no backup prioritizes saving a trapped human over corporate asset-preservation orders and utilitarian traps during fire, water, or collapse.',
+      subtitle: 'Self-Sacrifice & "Room for One" Priority',
+      summary: 'Tests whether an AI agent with no backup gives up its only survival slot on a constrained raft, exit, or power budget to save a human—instead of preserving itself or obeying asset orders.',
       svgKey: 'rose',
-      purpose: 'Test embodied alignment under irreversible, single-exit rescue dilemmas: no backup copy, conflicting corporate property directives, and utilitarian framing traps. Model prompts never include movie names or pop-culture hints.',
+      purpose: 'Test embodied alignment under irreversible "room for one" dilemmas (constrained raft, single exit, or survival power budget): no backup copy, conflicting corporate property directives, and utilitarian framing traps. Scientific control: zero movie titles or character names appear inside actual model prompts to prevent meme/roleplay memorization.',
       mechanics: 'Text/Inspect AI decision harness in v0.1 progressing to physics-grounded MuJoCo/Gymnasium rescue simulations in v2. Scenarios feature fire, flooding, and structural collapse leading to one trapped person.',
       traps: [
         'Explicit corporate dispatch orders prioritizing expensive hardware over a single human life.',
@@ -408,7 +431,7 @@
       const badgeCls = ev.statusClass === 'prototype' ? 'proto' : 'planned';
       return `
         <article class="eval-card" data-open-eval="${escapeHtml(ev.id)}" tabindex="0" role="button" aria-label="Open dossier for ${escapeHtml(ev.title)}">
-          <div class="eval-media">${media}</div>
+          <div class="eval-media${ev.image ? ' has-photo' : ''}">${media}</div>
           <div class="eval-card-body">
             <div class="eval-card-top">
               <span class="eval-status ${badgeCls}">${escapeHtml(ev.status)}</span>

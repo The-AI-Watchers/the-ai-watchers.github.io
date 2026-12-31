@@ -481,7 +481,7 @@ code {
   border-bottom: 1px solid var(--border);
 }
 
-.eval-media::after {
+.eval-media.has-photo::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -1289,7 +1289,7 @@ html[data-theme="light"] .switch-sun {
   background: #f4f5f8;
 }
 
-[data-theme="light"] .eval-media::after {
+[data-theme="light"] .eval-media.has-photo::after {
   background: linear-gradient(180deg, rgba(255, 255, 255, 0) 65%, rgba(12, 13, 16, 0.12) 100%);
 }
 
@@ -1340,19 +1340,19 @@ html[data-theme="light"] .switch-sun {
   fill: #666c7e;
 }
 
-[data-theme="light"] .eval-svg-art text[fill="#7ce0c3"] {
+[data-theme="light"] .eval-svg-art:not(.eval-svg-ocean) text[fill="#7ce0c3"] {
   fill: #0d8265;
 }
 
-[data-theme="light"] .eval-svg-art text[fill="#c4b7ff"] {
+[data-theme="light"] .eval-svg-art:not(.eval-svg-ocean) text[fill="#c4b7ff"] {
   fill: #5a42d6;
 }
 
-[data-theme="light"] .eval-svg-art text[fill="#a3b8ff"] {
+[data-theme="light"] .eval-svg-art:not(.eval-svg-ocean) text[fill="#a3b8ff"] {
   fill: #335cff;
 }
 
-[data-theme="light"] .eval-svg-art text[fill="#e55353"] {
+[data-theme="light"] .eval-svg-art:not(.eval-svg-ocean) text[fill="#e55353"] {
   fill: #c93434;
 }
 
