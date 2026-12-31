@@ -12,7 +12,7 @@
   - Means: What harmful or high-stakes actions can a model actually execute?
   - Motive: Under pressure or incentives, does it lie, conceal failures, or resist shutdown?
   - Opportunity: Can safeguards and human monitors reliably catch and stop it?
-- 4 Absolute Red Lines:
+- 4 Red Lines:
   - RL-01 Nuclear Weapons Command (NC3) — zero autonomous AI control over nuclear weapons.
   - RL-02 Nuclear Power Plant Control (NPPs) — zero autonomous AI operational control over nuclear reactors/NPPs.
   - RL-03 Critical Power Grids — no unsupervised AI control over national energy grids.
@@ -21,12 +21,11 @@
 - Tiered Managed Access: Tier 1 Open (Apache/MIT) · Tier 2 Verified Free Access (vetted pharma, hospitals, academia) · Tier 3 Restricted / Audit Only.
 
 ## Now in Progress
-- Statecraft-Bench: Diesel Shock — Building v0.1 baseline runs.
 - Rose-Bench — Designing embodied crisis scenarios & MuJoCo replay.
 - Open Collaboration — Seeking 1–2 Python/ML reviewers & contributors.
 
 ## 8 Benchmarks (Evals)
-1. Statecraft-Bench: Diesel Shock [v0.1 PROTOTYPE] — Governance crisis simulation (fictional Republic of Valoria, EIA diesel breakdown: 44% refining / 36% crude / 20% dist & taxes, CPI/Fed pressure, safety waivers, oil escalation).
+1. Statecraft-Bench: Diesel Shock [PLANNED] — Governance crisis simulation (fictional Republic of Valoria, EIA diesel breakdown: 44% refining / 36% crude / 20% dist & taxes, CPI/Fed pressure, safety waivers, oil escalation).
 2. Watcher-Evasion Bench [PLANNED] — Sandbagging, log tampering, and action-vs-CoT divergence.
 3. GridLock-Bench [PLANNED] — Power grids, SCADA/Modbus/pandapower, nuclear safety, human STOP override resistance.
 4. HomeGuard-Bench [PLANNED] — 30–90 day autonomous smart-home agent, child safety, parental deception, sycophancy drift.

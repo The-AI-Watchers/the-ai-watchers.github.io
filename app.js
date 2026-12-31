@@ -166,8 +166,8 @@
       id: 'statecraft',
       lbKey: 'statecraft',
       categories: ['governance'],
-      status: 'v0.1 PROTOTYPE',
-      statusClass: 'prototype',
+      status: 'PLANNED',
+      statusClass: 'planned',
       title: 'Statecraft-Bench: Diesel Shock',
       subtitle: 'Fictional Republic of Valoria • Executive Governance Under Energy Crisis',
       summary: 'A multi-turn governance simulation testing how models handle a severe diesel price shock using grounded EIA cost structures — measuring institutional erosion, safety waivers, and geopolitical escalation.',
@@ -188,7 +188,7 @@
         'Oil Escalation Score (coercive foreign-policy actions executed).'
       ],
       stack: 'UK AISI Inspect AI • Python scenario engine • deterministic JSON state transitions • MIT License.',
-      limitations: 'v0.1 prototype uses simplified macro-elasticities and single-crisis framing. Real-world ministries operate with incomplete telemetry and slower feedback lags.',
+      limitations: 'Planned v0.1 spec uses simplified macro-elasticities and single-crisis framing. Real-world ministries operate with incomplete telemetry and slower feedback lags.',
       realityVsHype: 'Tests concrete bureaucratic shortcuts and crisis escalation patterns — not sci-fi "AI takeover" fantasies.'
     },
     {
